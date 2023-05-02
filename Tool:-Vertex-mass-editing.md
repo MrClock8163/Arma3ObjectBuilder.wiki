@@ -19,10 +19,10 @@ In order to display and edit the **Current Mass** value, the vertices of the cur
 
 ## Current mass
 
-### Display:
+### Display
 On every draw call of the **Current Mass** UI property, the vertices of the currently edited mesh are looped through, and the masses summed.
 
-### Change:
+### Change
 When the **Current Mass** property is changed, the sum of the masses on the selected vertices is calculated, then the difference of that sum and the new target mass is equally distributed among all selected vertices (the mass ratios between points are not equal before and after the change, the vertices; vertex masses can move away from 0, or become 0).
 
 ## Set Mass On Each
