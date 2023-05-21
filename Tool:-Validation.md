@@ -1,6 +1,7 @@
 # Tool panel
 
-![Validation tool panel](https://github.com/MrClock8163/Arma3Toolbox/assets/48679831/55afae3b-1d0c-4e00-997a-cf79cf3c0c4c)
+![Validation tool panel](https://github.com/MrClock8163/Arma3Toolbox/assets/48679831/3c0ef4bb-d5c3-4c65-8283-8c0ed1897c19)
+
 
 ## Location
 **Object Builder** tab in the 3D viewport sidebar.
