@@ -1,3 +1,6 @@
+# Object Builder equivalent
+![Object Builder mass](https://github.com/MrClock8163/Arma3ObjectBuilder/assets/48679831/e8149c12-3dcb-4c27-872f-8a4696d9e736)
+
 # Tool panel
 
 ![Vertex mass editing tool panel](https://github.com/MrClock8163/Arma3Toolbox/assets/48679831/ac52cd57-cc38-4f96-9285-0d31f05676f2)
