@@ -4,7 +4,7 @@ The custom data JSON file can be used to add personal items to certain UI lists.
 The addon expects a specific structure to be found in the JSON. The specific sections must be named as required, and placed in the root object of the JSON file.
 
 ## `proxies`
-Section to define personal items for the [Common Proxies](https://github.com/MrClock8163/Arma3ObjectBuilder/wiki/Properties:-proxy) list. The key value is the name that will be shown in the list, the value is the path to the proxy model.
+Section to define personal items for the [Common Proxies](https://github.com/MrClock8163/Arma3ObjectBuilder/wiki/Properties:-proxy#common-proxies) list. The key value is the name that will be shown in the list, the value is the path to the proxy model.
 ```json
 "proxies": {
 	"Personal proxy 1": "path/to/proxy_1.p3d",
