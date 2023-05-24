@@ -29,7 +29,7 @@ Warnings:
 - **geometry is not triangulated, convexity is not definite**: the convexity check may not be valid (faces with more than 3 vertices can be concave themselves)
 
 Info:
-- distance of farthest point from object origin in meteres (world space transformations are not considered)
+- distance of farthest point from object origin in meters (world space transformations are not considered)
 
 ## Shadow Volume (and all sub-types)
 Errors:
