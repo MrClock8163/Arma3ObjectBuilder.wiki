@@ -30,4 +30,4 @@ Common named properties can be added through the "Common Named Property" button.
 
 ![Common named properties](https://github.com/MrClock8163/Arma3ObjectBuilder/assets/48679831/fffba77d-3356-4ba9-8ff9-7f8a59b09e06)
 
-It is possible to add personal items to the list through the custom data JSON file.
+It is possible to add personal items to the list through the [custom data](https://github.com/MrClock8163/Arma3ObjectBuilder/wiki/Custom-Data-JSON) JSON file.
