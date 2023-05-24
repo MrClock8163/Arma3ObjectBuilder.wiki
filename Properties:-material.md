@@ -2,6 +2,9 @@
 ![Material with procedural color](https://github.com/MrClock8163/Arma3ObjectBuilder/assets/48679831/719df7dc-be49-4142-a00b-820f24a71de4)
 ![Material with raw texture string](https://github.com/MrClock8163/Arma3ObjectBuilder/assets/48679831/1885f878-fd42-4378-a569-530ffa4aae10)
 
+# Object Builder equivalent
+![Object Builder face properties](https://github.com/MrClock8163/Arma3ObjectBuilder/assets/48679831/1fd578d7-900e-4652-9f65-ee592723ca73)
+
 # Location
 The panel is visible for all materials in the Material Properties of the Properties editor.
 
