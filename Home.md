@@ -12,19 +12,30 @@ This project's goal is to rework the original [ArmAToolbox](https://github.com/A
 
 The project is originally a fork of Alwarren's prository, but in reality instead of consisting of smaller changes to be merged into the main repository, it turned into a full rewrite of the add-on. Eventually, this repository will be detached from Alwarren's work to avoid confusion, and the ArmAToolbox code base removed.
 
-## Goals / Planned changes
-
-- Create a more fleshed out P3D importing functionality
-  - Options to group LODs
-  - Better proxy management
-  - Processing data currently discarded by the ArmAToolbox (vertex split normals)
-- Provide a better solution to proxy manipulation
-- Bring the UI more in line with the design of Blender
-  - Object and material properties belong to the properties panel
-  - Tools belong to the 3D viewport
-  - Remove redundant functions
-  - Clear up confusing tool names
-  - Add descriptive tooltips to properties
-- Provide additional tools (open to suggestions)
-  - More fleshed out hit points generator
-  - LOD validation utility functions
+## Main features (including planned items)
+- [x] **P3D import:**
+  - [x] import mesh data
+  - [x] import proper vertex split normals
+  - [x] separate proxy handling
+  - [x] grouping LODs by logical types
+- [x] **P3D export:**
+  - [x] export mesh data
+  - [x] export proper vertex normals
+  - [x] support sub-objects to LODs
+  - [x] handling of texture and material data
+  - [x] handling of translucent faces
+- [ ] **RTM export**
+- [ ] **DEM import**
+- [ ] **DEM export**
+- [x] **Tools:**
+  - [x] Hit point cloud generator
+  - [x] Vertex mass editor
+  - [x] LOD validation
+  - [x] conversion from **ArmAToolbox** setup style
+- [x] **Utility functions:**
+  - [x] Find non-convexities
+  - [x] Find non-closed
+  - [x] Find components
+  - [x] Convex hull
+  - [x] Component convex hull
+  - [x] Delete unused vertex groups
