@@ -54,3 +54,8 @@ As with any Blender material, multiple objects can have the same material applie
 ![Named selections](https://github.com/MrClock8163/Arma3ObjectBuilder/assets/48679831/023d28f6-a115-44b3-8b4a-37e95b7ee55c)
 
 Named selections can be defined as vertex groups.
+
+# Vertex Masses
+![Vertex Mass Editing](https://github.com/MrClock8163/Arma3ObjectBuilder/assets/48679831/bdf3dc7e-5138-4c65-8489-61e272fa2b8e)
+
+The vertex masses for geometry LODs can be edited with the [Vertex Mass Editing](https://github.com/MrClock8163/Arma3ObjectBuilder/wiki/Tool:-Vertex-Mass-Editing) tool.
