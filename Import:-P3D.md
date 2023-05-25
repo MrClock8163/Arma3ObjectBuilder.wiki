@@ -2,6 +2,10 @@
 
 Every LOD is imported as a separate object in the scene. By default, the proxies are separated from the LOD objects and parented back to them to allow easier manipulation.
 
+Materials are created for every texture-material combination in the P3D.
+
+For more information, see the [P3D setup](https://github.com/MrClock8163/Arma3ObjectBuilder/wiki/Setup:-P3D) page.
+
 # Location
 `File >> Import >> Arma 3 P3D (.p3d)`
 
