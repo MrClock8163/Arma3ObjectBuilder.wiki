@@ -25,8 +25,8 @@ The project is originally a fork of Alwarren's prository, but in reality instead
   - [x] handling of texture and material data
   - [x] handling of translucent faces
 - [ ] **RTM export**
-- [ ] **ESRI ASC DEM import**
-- [ ] **ESRI ASC DEM export**
+- [ ] **Esri ASC grid import**
+- [ ] **Esri ASC grid export**
 - [x] **Tools:**
   - [x] Hit point cloud generator
   - [x] Vertex mass editor
