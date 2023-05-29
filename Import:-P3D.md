@@ -42,3 +42,27 @@ The options are only enabled if the **Selections**, and **Allow Additional Data*
 - Nothing: proxies are not separated from the LOD object (their path data is lost due to Blender UI limitations)
 - Separate: proxies are separated from, and parented to the LOD objects, their properties are set up
 - Purge: proxies are separated from the LOD objects and deleted
+
+# Process
+1. file header is read for version and LOD count
+2. LODs are read from file one by one
+   1. vertices are read
+   2. split normals are read
+   3. face data is read
+   4. raw LOD mesh is created
+   5. TAGGs are processed
+      1. sharp edges
+      2. named properties
+      3. vertex masses
+      4. UV sets
+      5. named selections
+   6. LOD object is created
+   7. LOD properties are set up
+   8. materials are created (if applicable)
+   9. vertex split normals are set (if applicable)
+   10. named selections are added to object (including proxy placeholder names)
+3. selections are created
+4. proxies are post-processed (if applicable)
+   1. nothing
+   2. separate
+   3. purge
