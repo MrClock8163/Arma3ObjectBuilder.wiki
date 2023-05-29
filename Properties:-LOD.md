@@ -4,7 +4,7 @@
 ![Object Builder named properties](https://github.com/MrClock8163/Arma3ObjectBuilder/assets/48679831/258ddf8b-de51-4f9f-9c4d-858a18ea5909)
 
 # Location
-The panel is visible for all materials in the Object Data Properties of the Properties editor.
+The panel is visible for all mesh objects in the Object Data Properties of the Properties editor.
 
 # Properties
 ![LOD properties](https://github.com/MrClock8163/Arma3ObjectBuilder/assets/48679831/86dc37bb-7921-4b08-8ea5-bc7a9199cbfc)
