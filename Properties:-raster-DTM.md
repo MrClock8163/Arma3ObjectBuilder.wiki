@@ -1,5 +1,6 @@
 A raster DTM stores height values in a regular grid. 
 The DTM can be exported to the Esri ASCII grid format `*.asc`, that can be then imported into **Terrain Builder**.
+**Terrain Builder** assumes reference coordinates in **UTM** projection.
 
 The add-on only supports grids with equal resolution in both X and Y directions.
 Each vertex of a DTM mesh represents a pixel of the exported raster.
