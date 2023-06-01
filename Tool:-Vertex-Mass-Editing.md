@@ -1,3 +1,7 @@
+Tools to edit the vertex masses of Geometry LODs.
+
+⚠️ The panel is only visible in edit mode for the time being.
+
 # Object Builder equivalent
 ![Object Builder mass](https://github.com/MrClock8163/Arma3ObjectBuilder/assets/48679831/e8149c12-3dcb-4c27-872f-8a4696d9e736)
 
