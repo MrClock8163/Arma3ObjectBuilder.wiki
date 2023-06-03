@@ -28,8 +28,10 @@ The project is originally a fork of Alwarren's prository, but in reality instead
 - [x] **Esri ASC grid import**
 - [x] **Esri ASC grid export**
 - [x] **Tools:**
-  - [x] Hit point cloud generator
   - [x] Vertex mass editor
+  - [x] Proxy tools
+  - [x] Hit point cloud generator
+  - [x] RTM frame tools
   - [x] LOD validation
   - [x] conversion from **ArmAToolbox** setup style
 - [x] **Utility functions:**
