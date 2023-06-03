@@ -3,7 +3,7 @@
 For information about preparing a scene for export to P3D, visit the [P3D setup](https://github.com/MrClock8163/Arma3ObjectBuilder/wiki/Setup:-P3D) page.
 
 # Location
-`File >> Export >> Arma 3 P3D (.p3d)`
+`File >> Export >> Arma 3 model (.p3d)`
 
 # Properties
 ## Selected Only
