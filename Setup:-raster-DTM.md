@@ -1,5 +1,7 @@
 A DTM can used for terrain creation in **Terrain Builder**.
 
+# DTM mesh
+
 ![kép](https://github.com/MrClock8163/Arma3ObjectBuilder/assets/48679831/aa9562dc-3d2a-49bc-96d4-8a615949d61b)
 
 The terrain mesh can be made using any techniques, as long as the result follows some rules.
@@ -16,3 +18,10 @@ The terrain mesh can be made using any techniques, as long as the result follows
 
 - the X and Y coordinates do not have to be to scale as those will be defined by the **Raster Spacing** property in the exported file
 - the Z coordinates are directly written into the exported file
+
+# Properties
+![Raster DTM properties](https://github.com/MrClock8163/Arma3ObjectBuilder/assets/48679831/95410a90-ebcd-415b-969a-9f429bfc4225)
+
+The DTM properties define the spacing of raster points, as well as the geolocation of the terrain (Terrain Builder expects UTM coordinates).
+
+For more information, see the [DTM properties](https://github.com/MrClock8163/Arma3ObjectBuilder/wiki/Properties:-raster-DTM) page.
