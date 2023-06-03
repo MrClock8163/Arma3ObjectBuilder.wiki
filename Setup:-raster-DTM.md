@@ -1,4 +1,4 @@
-A DTM can used for terrain creation in **Terrain Builder**.
+A DTM can be used for terrain creation in **Terrain Builder**.
 
 # DTM mesh
 
