@@ -22,7 +22,8 @@ End of the frame range to export. (The value is updated to the End value of the 
 
 # Process
 1. Armature bone names are collected and written to the output RTM (only those bones that only have `a-z, A-Z, 0-9, _` characters in their name)
-2. Frames are written to the output RTM
+2. Motion vector is read or calculated and written to the output RTM
+3. Frames are written to the output RTM
    1. Frame indices are gathered
       - frames added to the RTM frame list of the armature
       - if **Clamp To Range** is enabled, the list is clamped to the range defined by **Start** and **End**
