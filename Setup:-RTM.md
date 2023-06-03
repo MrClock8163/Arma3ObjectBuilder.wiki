@@ -8,7 +8,7 @@ This section aims to explain how to set up armature animations for [export to RT
 An armature must have at least 1 bone to allow an RTM export.
 
 ## Properties
-The properties for RTM animations are stored in armature objects. For more information, see the RTM properties page.
+The properties for RTM animations are stored in armature objects. For more information, see the [RTM properties](https://github.com/MrClock8163/Arma3ObjectBuilder/wiki/Properties:-RTM) page.
 
 ![kép](https://github.com/MrClock8163/Arma3ObjectBuilder/assets/48679831/16139978-eec9-4fa0-a172-48e1abc74f60)
 
