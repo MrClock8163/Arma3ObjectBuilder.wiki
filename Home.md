@@ -24,7 +24,7 @@ The project is originally a fork of Alwarren's prository, but in reality instead
   - [x] support sub-objects to LODs
   - [x] handling of texture and material data
   - [x] handling of translucent faces
-- [ ] **RTM export**
+- [x] **RTM export**
 - [x] **Esri ASC grid import**
 - [x] **Esri ASC grid export**
 - [x] **Tools:**
