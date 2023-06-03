@@ -27,7 +27,7 @@ The project is originally a fork of Alwarren's prository, but in reality instead
     - [x] support sub-objects to LODs
     - [x] handling of texture and material data
     - [x] handling of translucent faces
-  - [x] RTM:
+  - [x] [RTM](https://github.com/MrClock8163/Arma3ObjectBuilder/wiki/Export:-RTM):
     - [x] static poses
     - [x] full animations
   - [x] [ASC](https://github.com/MrClock8163/Arma3ObjectBuilder/wiki/Export:-ASC) (Esri ASCII grid)
