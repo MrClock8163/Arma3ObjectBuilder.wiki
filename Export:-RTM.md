@@ -1,6 +1,6 @@
 ![Export RTM options](https://github.com/MrClock8163/Arma3ObjectBuilder/assets/48679831/70107174-3df8-45c6-aecf-d3f922fe6495)
 
-For information about preparing an animation for export to RTM, visit the RTM setup page.
+For information about preparing an animation for export to RTM, visit the [RTM setup](https://github.com/MrClock8163/Arma3ObjectBuilder/wiki/Setup:-RTM) page.
 
 # Location
 `File >> Export >> Arma 3 animation (.rtm)`
