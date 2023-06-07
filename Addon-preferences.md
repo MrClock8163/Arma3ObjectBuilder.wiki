@@ -1,7 +1,10 @@
 # General
-![General prefernces](https://github.com/MrClock8163/Arma3ObjectBuilder/assets/48679831/248cf47f-5f02-423e-baaf-4400bde88ccb)
+![General prefernces](https://github.com/MrClock8163/Arma3ObjectBuilder/assets/48679831/9d9206b3-b676-4ea2-aaf2-32ccbdcfe718)
 
-The general category does not contain any settings at the present time.
+## Show Tool Help Links
+When the option is enabled, links to the documentation are displayed in the header of tool panels.
+
+![kép](https://github.com/MrClock8163/Arma3ObjectBuilder/assets/48679831/322beacf-9c8b-40cc-95d0-69e99fdcc65a)
 
 # Paths
 ![Path preferences](https://github.com/MrClock8163/Arma3ObjectBuilder/assets/48679831/7c7ca060-ba2d-41a6-864e-c8c05a3bef68)
