@@ -2,7 +2,7 @@ Tool to programmatically convert the object setups from the ArmaToolbox (ATBX) v
 
 # Tool panel
 
-![Conversion tool panel](https://github.com/MrClock8163/Arma3ObjectBuilder/assets/48679831/596b2628-b2f5-42f5-b50a-5d48fab37c39)
+![Conversion tool panel](https://github.com/MrClock8163/Arma3ObjectBuilder/assets/48679831/249293d4-fd86-4db8-97a0-26a0deb828ac)
 
 ## Location
 **Object Builder** tab in the 3D viewport sidebar
@@ -14,6 +14,7 @@ Tool to programmatically convert the object setups from the ArmaToolbox (ATBX) v
   - DTM
   - Armature
 - Cleanup: remove/reset the ATBX properties
+- Dynamic Object Naming: enable Dynamic Object Naming for converted objects
 
 ## Operators
 - Convert Setup: convert ATBX-style object setups to the A3OB system
