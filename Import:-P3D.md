@@ -1,4 +1,4 @@
-![Import P3D options](https://github.com/MrClock8163/Arma3ObjectBuilder/assets/48679831/9e53c779-6419-4b55-997d-32e9f9072948)
+![Import P3D options](https://github.com/MrClock8163/Arma3ObjectBuilder/assets/48679831/8e4358bc-3206-4745-a14b-9db0e5a6f2d1)
 
 Every LOD is imported as a separate object in the scene. By default, the proxies are separated from the LOD objects and parented back to them to allow easier manipulation.
 
@@ -10,6 +10,9 @@ For more information, see the [P3D setup](https://github.com/MrClock8163/Arma3Ob
 `File >> Import >> Arma 3 P3D (.p3d)`
 
 # Properties
+## Dynamic Naming
+Enable Dynamic Object Naming for all imported objects.
+
 ## Validate Meshes
 Validate LOD meshes after import. Invalid data is removed from the objects (duplicate faces, duplicate edges, etc.)
 
