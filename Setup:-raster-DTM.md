@@ -20,7 +20,7 @@ The terrain mesh can be made using any techniques, as long as the result follows
 - the Z coordinates are directly written into the exported file
 
 # Properties
-![Raster DTM properties](https://github.com/MrClock8163/Arma3ObjectBuilder/assets/48679831/95410a90-ebcd-415b-969a-9f429bfc4225)
+![Raster DTM properties](https://github.com/MrClock8163/Arma3ObjectBuilder/assets/48679831/f91bc034-4cdc-4721-bc90-3617483ed070)
 
 The DTM properties define the spacing of raster points, as well as the geolocation of the terrain (Terrain Builder expects UTM coordinates).
 
