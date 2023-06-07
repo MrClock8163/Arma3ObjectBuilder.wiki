@@ -7,10 +7,15 @@ The panel is only visible for proxy objects added from the `3D View >> Add >> Ar
 ![Add Arma 3 Proxy](https://github.com/MrClock8163/Arma3ObjectBuilder/assets/48679831/1355fc46-74ec-47e3-a73a-5ed09ac2e490)
 
 # Properties
-![Proxy properties](https://github.com/MrClock8163/Arma3ObjectBuilder/assets/48679831/8c1dfaa1-6c9a-49b1-be01-cef5f4af22cd)
+![Proxy properties](https://github.com/MrClock8163/Arma3ObjectBuilder/assets/48679831/83dc270a-e635-4a92-9b27-6d202ca558c5)
 
 ## Is P3D Proxy
 Automatically enabled for proxy objects. Cannot be changed manually.
+
+## Dynamic Object Naming
+When Dynamic Object Naming is enabled, the name of the proxy object and the linked mesh data is automatically generated from the proxy path and index. The name is also updated when one of these properties is changed.
+
+![kép](https://github.com/MrClock8163/Arma3ObjectBuilder/assets/48679831/ebdff75a-6f1a-40e1-9700-a4e90db608cb)
 
 ## Path
 Path to the proxy model. The path may be preprocessed during export depending on the [addon preferences](https://github.com/MrClock8163/Arma3ObjectBuilder/wiki/Addon-preferences), and the file extension will be stripped.
