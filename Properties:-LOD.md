@@ -7,10 +7,15 @@
 The panel is visible for all mesh objects in the Object Data Properties of the Properties editor.
 
 # Properties
-![LOD properties](https://github.com/MrClock8163/Arma3ObjectBuilder/assets/48679831/86dc37bb-7921-4b08-8ea5-bc7a9199cbfc)
+![LOD properties](https://github.com/MrClock8163/Arma3ObjectBuilder/assets/48679831/dd2cdb03-6f0c-4bf3-8e80-bad198bc24a0)
 
 ## Is P3D LOD
 Enables mesh object for export to P3D, as well as further LOD properties.
+
+## Dynamic Object Naming
+When Dynamic Object Naming is enabled, the name of the LOD object and the linked mesh data is automatically generated from the LOD type and index/resolution. The name is also updated when one of these properties is changed.
+
+![Dynamic LOD object naming](https://github.com/MrClock8163/Arma3ObjectBuilder/assets/48679831/4b51757a-c2e9-4409-a4da-27ded6ad588b)
 
 ## Type
 Type of LOD.
