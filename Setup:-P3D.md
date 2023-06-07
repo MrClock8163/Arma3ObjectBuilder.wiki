@@ -6,7 +6,7 @@ This section aims to explain how to set up objects in a Blender scene for [expor
 ## Main LOD object
 A LOD is defined by an object set to be a P3D LOD.
 
-![LOD properties](https://github.com/MrClock8163/Arma3ObjectBuilder/assets/48679831/b5eecb71-3aea-45d7-916b-4c21153d28ab)
+![LOD properties](https://github.com/MrClock8163/Arma3ObjectBuilder/assets/48679831/284eec13-60c1-446c-af5f-38b97daabcd4)
 
 This object specifies the LOD type, resolution (if applicable) and named properties of the LOD. For more information, see the [LOD properties](https://github.com/MrClock8163/Arma3ObjectBuilder/wiki/Properties:-LOD) page.
 
@@ -30,7 +30,7 @@ During export, the sub-objects are merged into the LOD object.
 ⚠️ Sub-objects should not have the **Is P3D LOD** property turned on.
 
 ## Proxies
-![Proxy proprties](https://github.com/MrClock8163/Arma3ObjectBuilder/assets/48679831/ff5beb30-6d61-4f61-b325-d6bddbed3930)
+![Proxy proprties](https://github.com/MrClock8163/Arma3ObjectBuilder/assets/48679831/a283dee0-0781-41d0-84a7-55ceffc5755d)
 
 Proxies are very similar to sub-objects. They must be parented to the LOD object (proxies cannot be merged into the LOD object like in the [ArmaToolbox](https://github.com/AlwarrenSidh/ArmAToolbox) workflow as that would cause the loss of proxy data).
 
@@ -44,7 +44,6 @@ Proxy objects define the proxy paths and indices. For more information, see the 
 
 # Materials
 ![Material properties](https://github.com/MrClock8163/Arma3ObjectBuilder/assets/48679831/d6dbeb78-295a-4c67-b314-52181b0b0ae1)
-
 
 Material data can be set through the use of Blender materials. The materials hold special properties to define textures and RVMATs. For more information, see the [material properties](https://github.com/MrClock8163/Arma3ObjectBuilder/wiki/Properties:-Material) page.
 
