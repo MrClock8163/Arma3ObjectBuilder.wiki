@@ -9,10 +9,11 @@ Each vertex of a DTM mesh represents a pixel of the exported raster.
 The panel is visible for all mesh objects in the Object Data Properties of the Properties editor.
 
 # Properties
-![Raster DTM properties](https://github.com/MrClock8163/Arma3ObjectBuilder/assets/48679831/b12f235d-6f85-47d8-8d31-beafe5c65b93)
+![Raster DTM properties](https://github.com/MrClock8163/Arma3ObjectBuilder/assets/48679831/2b995a63-42e7-4310-94ff-c80979742508)
 
 ## Raster Spacing
-Side length of a raster cell.
+- Manual: side length of a raster cell is set explicitly
+- Calculated: spacing is calculated as the distance between the first two points of the first row in the raster
 
 ## Origin
 - Center: the reference origin is the center of the lower left cell
