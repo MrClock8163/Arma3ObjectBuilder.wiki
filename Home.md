@@ -6,4 +6,4 @@
 
 # Documentation was moved
 
-The addon documentation was moved, and can be found on [GitBook](https://mrcmodding.gitbook.io/arma-3-object-builder/home).
+The addon documentation was moved. It can be found on [GitBook](https://mrcmodding.gitbook.io/arma-3-object-builder/home).
